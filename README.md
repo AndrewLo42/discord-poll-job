@@ -8,3 +8,4 @@
 - Send a message on the day that won according to poll?
 -- Would require a way to set up a new action
 - Fix the Cron job time, no longer sends at 9am pst
+ 
